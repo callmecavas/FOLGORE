@@ -1,4 +1,4 @@
-ios-image-filters
+hsuanchihs
 ======================
 
 These days everyone seems to want instagram-style filters for images on iPhone. The way to do this (I think) is to examine how people have implemented equivalent filters in Photoshop and code them in objective c. Unfortunately, the imaging libraries are all geared for gaming. For non-game developers who just want simple image processing, this is overkill.
@@ -36,7 +36,7 @@ Copy and paste the ImageFilter.* and Curves/* classes into your project. It's im
 
 How to use
 ======================
-    #import "ImageFilter.h"
+# hsuanchihs
     UIImage *image = [UIImage imageNamed:@"landscape.jpg"];
     self.imageView.image = [image sharpen];
     // Or
@@ -46,8 +46,8 @@ How to use
 
 What it looks like
 ======================
-![Screen shot 1](/esilverberg/ios-image-filters/raw/master/docs/ss1.png)
-![Screen shot 2](/esilverberg/ios-image-filters/raw/master/docs/ss2.png)
+![Screen shot 1](/esilverberg/hsuanchihs/raw/master/docs/ss1.png)
+![Screen shot 2](/esilverberg/hsuanchihs/raw/master/docs/ss2.png)
 
 
 What is still broken
