@@ -36,7 +36,7 @@ Copy and paste the ImageFilter.* and Curves/* classes into your project. It's im
 
 How to use
 ======================
-# EBIC
+# FOLGORE
     UIImage *image = [UIImage imageNamed:@"landscape.jpg"];
     self.imageView.image = [image sharpen];
     // Or
